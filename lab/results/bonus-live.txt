@@ -1,0 +1,7 @@
+Provider: custom | Model: qwen2.5-0.5b-instruct
+| Agent         | Mode    |   Recall |   Prompt estimate (recall) |   Provider input |   Provider output |   Recall seconds | Answer                                                                  |
+|---------------|---------|----------|----------------------------|------------------|-------------------|------------------|-------------------------------------------------------------------------|
+| BaselineAgent | offline |    0.000 |                          9 |                — |                 — |            0.001 | Mình chưa có thông tin về tên, nơi ở hiện tại.                          |
+| BaselineAgent | live    |    0.000 |                         49 |               69 |                20 |            1.023 | Tôi là một mô hình ngôn ngữ tự nhiên, không có tên hay địa điểm cụ thể. |
+| AdvancedAgent | offline |    1.000 |                         17 |                — |                 — |            0.001 | Tên: Mai. Nơi ở hiện tại: Hội An.                                       |
+| AdvancedAgent | live    |    1.000 |                         91 |              123 |                13 |            0.518 | Tên mình là Mai, và mình đang ở Hội An.                                 |

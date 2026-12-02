@@ -1,0 +1,6 @@
+Confidence 0.40 -> Nơi ở hiện tại: Vị Thanh.
+Confidence 0.70 -> Nơi ở hiện tại: Long Xuyên.
+.TTL off at +10s -> Tên: Phương. Đồ uống yêu thích: trà sen. Món ăn yêu thích: bánh đúc.
+TTL 10s at +10s -> Tên: Phương. Đồ uống yêu thích: trà sen. Mình chưa có thông tin về món ăn yêu thích.
+.
+2 passed, 7 deselected in 0.13s
